@@ -1,0 +1,30 @@
+#body{
+    background-color:black;
+}
+
+
+
+
+#navigation{
+    background-color:gold;
+    border-radius: 15px;
+    padding: auto;
+    height: 60px;
+    overflow: hidden;
+    display: flex;
+}
+
+#navigation a {
+    color: black;
+    float: left;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+#heading{
+    padding: 20px;
+   
+}
+
